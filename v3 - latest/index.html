@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIT — Lohiya Intelligent Technologies | AI-Powered Enterprise</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- External Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.27/bundled/lenis.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- 3D Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <a class="nav-logo" href="#">
+                <img class="theme-logo" src="../assets/lit-new-logo.png" alt="LIT Logo">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#solutions" class="nav-link">Solutions</a></li>
+                <li><a href="#why" class="nav-link">Why LIT</a></li>
+                <li><a href="#process" class="nav-link">Process</a></li>
+                <li><a href="#contact" class="nav-cta">Get Started</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="badge fade-up">Intelligence Redefined</div>
+                    <h1 class="split-text">Deliver Smarter <br><span class="grad-text">with AI</span></h1>
+                    <p class="hero-sub fade-up">Lohiya Intelligent Technologies empowers enterprises with high-performance neural solutions architected for the future of industry.</p>
+                    <div class="hero-btns fade-up">
+                        <a href="#solutions" class="btn btn-primary magnetic" data-strength="20">Explore Solutions</a>
+                        <a href="#contact" class="btn btn-outline magnetic" data-strength="20">Talk to an Expert</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-scroll-indicator">
+                <div class="mouse"></div>
+                <span>Scroll to Explore</span>
+            </div>
+        </section>
+
+        <!-- Stats Counter -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="200">0</span><span class="plus">+</span>
+                        <p>Projects Delivered</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="40">0</span><span class="plus">+</span>
+                        <p>Enterprise Clients</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="98">0</span><span class="plus">%</span>
+                        <p>Satisfaction Rate</p>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-num" data-val="10">0</span><span class="plus">x</span>
+                        <p>Faster Deployment</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Solutions Section (Bento Style) -->
+        <section class="solutions-section" id="solutions">
+            <div class="container">
+                <div class="section-header">
+                    <span class="label">Our Capabilities</span>
+                    <h2 class="split-text">Solutions built for <span class="grad-text">every layer</span></h2>
+                </div>
+                
+                <div class="solutions-grid">
+                    <!-- Solution 1: AI/ML -->
+                    <div class="solution-card card-lg" data-parallax="0.1">
+                        <div class="card-icon"><i data-lucide="brain"></i></div>
+                        <div class="card-content">
+                            <h3>AI & Machine Learning</h3>
+                            <p>Custom ML models, NLP pipelines, and generative AI solutions fine-tuned to your specific domain.</p>
+                            <div class="tags">
+                                <span>LLM Fine-tuning</span>
+                                <span>NLP</span>
+                                <span>Vision AI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Solution 2: Automation -->
+                    <div class="solution-card" data-parallax="0.05">
+                        <div class="card-icon"><i data-lucide="zap"></i></div>
+                        <div class="card-content">
+                            <h3>Intelligent Automation</h3>
+                            <p>AI-driven workflows that eliminate repetitive tasks and accelerate operations.</p>
+                        </div>
+                    </div>
+
+                    <!-- Solution 3: Conversational -->
+                    <div class="solution-card" data-parallax="0.15">
+                        <div class="card-icon"><i data-lucide="message-square"></i></div>
+                        <div class="card-content">
+                            <h3>Conversational AI</h3>
+                            <p>Intelligent agents built on modern LLM architectures for high-end customer engagement.</p>
+                        </div>
+                    </div>
+
+                    <!-- Solution 4: Outlet Productivity (Special Mention) -->
+                    <div class="solution-card card-full" data-parallax="0.08">
+                        <div class="card-icon"><i data-lucide="store"></i></div>
+                        <div class="card-content">
+                            <div class="flex-content">
+                                <div>
+                                    <h3>Outlet Productivity AI</h3>
+                                    <p>Purpose-built for Kirana, Pharmacies, QSRs and FMCG outlets — driving intelligence at the last mile.</p>
+                                </div>
+                                <div class="tags">
+                                    <span>Kirana Intelligence</span>
+                                    <span>Demand Prediction</span>
+                                    <span>FMCG Optim</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why LIT Section -->
+        <section class="why-section" id="why">
+            <div class="container">
+                <div class="why-grid">
+                    <div class="why-content">
+                        <span class="label">The Edge</span>
+                        <h2 class="split-text">The <span class="grad-text">LIT Advantage</span></h2>
+                        <div class="advantage-list">
+                            <div class="adv-item">
+                                <span class="adv-num">01</span>
+                                <div>
+                                    <h4>Domain-First Design</h4>
+                                    <p>Architected around your industry's unique data and workflows.</p>
+                                </div>
+                            </div>
+                            <div class="adv-item">
+                                <span class="adv-num">02</span>
+                                <div>
+                                    <h4>End-to-End Ownership</h4>
+                                    <p>We own the entire AI lifecycle as your strategic technology partner.</p>
+                                </div>
+                            </div>
+                            <div class="adv-item">
+                                <span class="adv-num">03</span>
+                                <div>
+                                    <h4>Measurable ROI</h4>
+                                    <p>Engagements tied to real efficiency gains and cost reduction.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="why-visual">
+                        <div class="glow-sphere"></div>
+                        <img src="../assets/lit-new-logo.png" alt="LIT Brand" class="floating-logo">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Horizontal Scroll Process Section -->
+        <section class="horizontal-scroll-section" id="process">
+            <div class="horizontal-scroll-container">
+                <div class="horizontal-scroll-track">
+                    <div class="horizontal-scroll-slide intro-slide">
+                        <span class="label">Roadmap</span>
+                        <h2 class="split-text">From Vision to <span class="grad-text">Production</span></h2>
+                        <p>We follow a rigorous neural-first deployment methodology to ensure every solution is production-ready.</p>
+                    </div>
+                    
+                    <div class="horizontal-scroll-slide step-slide">
+                        <div class="step-num">01</div>
+                        <div class="step-icon"><i data-lucide="search"></i></div>
+                        <h3>Discover</h3>
+                        <p>Deep-dive into challenges to define AI use cases and data feasibility.</p>
+                    </div>
+
+                    <div class="horizontal-scroll-slide step-slide">
+                        <div class="step-num">02</div>
+                        <div class="step-icon"><i data-lucide="cpu"></i></div>
+                        <h3>Design</h3>
+                        <p>Architecture blueprint and model selection strategy for optimal performance.</p>
+                    </div>
+
+                    <div class="horizontal-scroll-slide step-slide">
+                        <div class="step-num">03</div>
+                        <div class="step-icon"><i data-lucide="code"></i></div>
+                        <h3>Build</h3>
+                        <p>Agile development with rapid prototyping cycles and continuous refinement.</p>
+                    </div>
+
+                    <div class="horizontal-scroll-slide step-slide">
+                        <div class="step-num">04</div>
+                        <div class="step-icon"><i data-lucide="rocket"></i></div>
+                        <h3>Deploy</h3>
+                        <p>Production-grade scale with MLOps monitoring and automated feedback loops.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section" id="contact">
+            <div class="container">
+                <div class="cta-card">
+                    <h2 class="split-text">Ready to <span class="grad-text">Deliver Smarter?</span></h2>
+                    <p>Partner with LIT to build the next generation of intelligent systems.</p>
+                    <div class="cta-btns">
+                        <a href="mailto:contact@lohiyaai.com" class="btn btn-primary magnetic" data-strength="20">Connect with us</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="../assets/lit-new-logo.png" alt="LIT Logo" class="footer-logo">
+                    <p>Architecting high-performance neural solutions for the modern enterprise.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Solutions</h4>
+                    <ul>
+                        <li><a href="#">Machine Learning</a></li>
+                        <li><a href="#">Intelligent Automation</a></li>
+                        <li><a href="#">Outlet Productivity</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#why">Why LIT</a></li>
+                        <li><a href="#process">Process</a></li>
+                        <li><a href="mailto:contact@lohiyaai.com">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lohiya Intelligent Technologies. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
