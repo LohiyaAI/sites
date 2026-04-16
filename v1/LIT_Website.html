@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LOHIYA Intelligent Technologies — Deliver Smarter with AI</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM%20Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link href="preview.css" rel="stylesheet">
+  <style>
+    /* Custom font/size overrides from Studio */
+    :root {
+      --fh: 'Syne';
+      --fb: 'DM Sans';
+      --fs-hero-sub: 18px;
+      --fs-section-title: clamp(28px, 3.8vw, 52px);
+      --fs-section-desc: 16px;
+      --fs-card-title: 18px;
+      --fs-card-body: 14px;
+      --fs-stat-num: 52px;
+      --fs-stat-label: 11px;
+      --fs-banner-title: 18px;
+      --fs-banner-desc: 12px;
+      --fs-step-title: 16px;
+      --fs-step-desc: 14px;
+      --fs-team-name: 18px;
+      --fs-team-role: 11px;
+      --fs-team-bio: 14px;
+      --fs-about-num: 26px;
+      --fs-about-body: 16px;
+      --fs-cta-title: clamp(24px, 3vw, 42px);
+      --fs-cta-desc: 16px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="ticker-bar" id="tickerBar">
+    <div class="ticker-inner"><span class="tick-item">🚀 New: Outlet Productivity AI for Kirana, Pharmacy, QSRs &amp;
+        FMCG Stores</span><span class="tick-sep">◆</span><span class="tick-item">💡 AI-powered enterprise solutions —
+        Lohiya Intelligent Technologies</span><span class="tick-sep">◆</span><span class="tick-item">✅ Trusted by 40+
+        enterprise clients across India &amp; beyond</span><span class="tick-sep">◆</span><span class="tick-item">📣 Now
+        hiring: AI Engineers, ML Architects &amp; Data Scientists</span><span class="tick-sep">◆</span><span
+        class="tick-item">🚀 New: Outlet Productivity AI for Kirana, Pharmacy, QSRs &amp; FMCG Stores</span><span
+        class="tick-sep">◆</span><span class="tick-item">💡 AI-powered enterprise solutions — Lohiya Intelligent
+        Technologies</span><span class="tick-sep">◆</span><span class="tick-item">✅ Trusted by 40+ enterprise clients
+        across India &amp; beyond</span><span class="tick-sep">◆</span><span class="tick-item">📣 Now hiring: AI
+        Engineers, ML Architects &amp; Data Scientists</span><span class="tick-sep">◆</span></div>
+  </div>
+  <nav>
+    <a class="nav-logo" href="#">
+      <!-- <img class="nlm" src="assets/LIT_Logo.png" alt="LIT Logo"> -->
+      <img class="nlm theme-logo" src="assets/lit-new-logo.png" alt="LIT Logo">
+      <!-- <div>
+        <div class="nb1">LOHIYA</div>
+        <div class="nb2">Intelligent Technologies</div>
+      </div> -->
+    </a>
+    <ul class="nav-links">
+      <li class="nav-li has-dd"><a href="#offerings" class="">Solutions<span class="arr-ico">▼</span></a>
+        <ul class="dd1">
+          <li class="has-sub2"><a href="#offerings"><span class="dd1-dot"></span>AI & Machine Learning<span
+                class="arr2">▸</span></a>
+            <ul class="dd2">
+              <li><a href="#offerings"><span class="dd2-arr">▸</span>NLP & Text AI</a></li>
+              <li><a href="#offerings"><span class="dd2-arr">▸</span>Computer Vision</a></li>
+            </ul>
+          </li>
+          <li class=""><a href="#offerings"><span class="dd1-dot"></span>Intelligent Automation</a></li>
+          <li class="has-sub2"><a href="#offerings"><span class="dd1-dot"></span>Outlet Productivity AI<span
+                class="arr2">▸</span></a>
+            <ul class="dd2">
+              <li><a href="#offerings"><span class="dd2-arr">▸</span>Kirana AI</a></li>
+              <li><a href="#offerings"><span class="dd2-arr">▸</span>Pharmacy AI</a></li>
+              <li><a href="#offerings"><span class="dd2-arr">▸</span>QSR AI</a></li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+      <li class="nav-li has-dd"><a href="#offerings" class="">Analytics<span class="arr-ico">▼</span></a>
+        <ul class="dd1">
+          <li class=""><a href="#offerings"><span class="dd1-dot"></span>Data Analytics & BI</a></li>
+          <li class=""><a href="#offerings"><span class="dd1-dot"></span>Cloud Infrastructure</a></li>
+        </ul>
+      </li>
+      <li class="nav-li has-dd"><a href="#about" class="">About Us<span class="arr-ico">▼</span></a>
+        <ul class="dd1">
+          <li class=""><a href="#about"><span class="dd1-dot"></span>Who We Are</a></li>
+          <li class="has-sub2"><a href="#leadership"><span class="dd1-dot"></span>Leadership Team<span
+                class="arr2">▸</span></a>
+            <ul class="dd2">
+              <li><a href="#leadership"><span class="dd2-arr">▸</span>Executive Team</a></li>
+              <li><a href="#leadership"><span class="dd2-arr">▸</span>Board of Directors</a></li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+      <li class="nav-li"><a href="#why" class="">Why LIT</a></li>
+      <li class="nav-li"><a href="#contact" class="nav-cta">Get Started</a></li>
+    </ul>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+  </nav>
+  <div class="hero" id="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+    <div class="hero-inner">
+      <!-- <img class="logo" src="assets/LIT_Logo.png" alt="LIT Logo"> -->
+      <img class="logo theme-logo" src="../assets/lit-new-logo.png" alt="LIT Logo">
+      <div class="hero-tag">AI-Powered Enterprise Solutions</div>
+      <div class="hero-hl">
+        <span class="hw-deliver">DELIVER</span>
+        <span class="hw-smarter">SMARTER</span>
+        <div class="hw-row"><span class="hw-with">with</span><span class="hw-ai">AI</span></div>
+      </div>
+      <p class="hero-sub">Lohiya Intelligent Technologies empowers enterprises with cutting-edge AI solutions — from
+        intelligent automation to real-time analytics, built for the future.</p>
+      <div class="hero-actions">
+        <a href="#offerings" class="btn-p">Explore Solutions</a>
+        <a href="#about" class="btn-o">About Us</a>
+      </div>
+    </div>
+  </div>
+  <div class="banners-section">
+    <div class="banners-grid">
+      <div class="bnr-card rv" style="--acc:#00c853">
+        <div class="bnr-img" style="background:rgba(0,200,83,0.1)">🏠</div>
+        <div>
+          <div class="bnr-card-title">Outlet Productivity AI</div>
+          <div class="bnr-card-desc">Kirana · Pharmacy · QSR · FMCG</div>
+        </div>
+        <div class="bnr-dot" style="background:#00c853;box-shadow:0 0 10px #00c853"></div>
+      </div>
+      <div class="bnr-card rv" style="--acc:#1a5cff">
+        <div class="bnr-img" style="background:rgba(26,92,255,0.1)">🤖</div>
+        <div>
+          <div class="bnr-card-title">Enterprise AI Platform</div>
+          <div class="bnr-card-desc">Build · Deploy · Scale smarter</div>
+        </div>
+        <div class="bnr-dot" style="background:#1a5cff;box-shadow:0 0 10px #1a5cff"></div>
+      </div>
+      <div class="bnr-card rv" style="--acc:#00c853">
+        <div class="bnr-img" style="background:rgba(0,200,83,0.1)">⚡</div>
+        <div>
+          <div class="bnr-card-title">10x Faster Delivery</div>
+          <div class="bnr-card-desc">AI-accelerated workflows</div>
+        </div>
+        <div class="bnr-dot" style="background:#00c853;box-shadow:0 0 10px #00c853"></div>
+      </div>
+    </div>
+  </div>
+  <div class="stats-bar" id="statsBar">
+    <div class="stat-item rv">
+      <div class="stat-num">200+</div>
+      <div class="stat-label">Projects Delivered</div>
+    </div>
+    <div class="stat-item rv">
+      <div class="stat-num">98%</div>
+      <div class="stat-label">Client Satisfaction</div>
+    </div>
+    <div class="stat-item rv">
+      <div class="stat-num">40+</div>
+      <div class="stat-label">Enterprise Clients</div>
+    </div>
+    <div class="stat-item rv">
+      <div class="stat-num">10x</div>
+      <div class="stat-label">Faster Deployment</div>
+    </div>
+  </div>
+  <div class="sec-offerings section" id="offerings">
+    <div class="sec-inner">
+      <div class="off-head rv"><span class="slbl">What We Build</span>
+        <h2 class="sttl">AI Solutions That Move Business Forward</h2>
+        <p class="sdesc">From custom ML models to enterprise automation — every solution is engineered for measurable
+          impact.</p>
+      </div>
+      <div class="offerings-grid">
+        <div class="oc rv">
+          <div class="oc-icon-box">🤖</div>
+          <h3>AI & Machine Learning</h3>
+          <p>Custom ML models, NLP pipelines, computer vision systems, and generative AI solutions fine-tuned to your
+            domain.</p>
+          <div class="otags"><span class="tag">LLM Fine-tuning</span><span class="tag">NLP</span><span
+              class="tag">Vision AI</span></div>
+        </div>
+        <div class="oc rv">
+          <div class="oc-icon-box">⚡</div>
+          <h3>Intelligent Automation</h3>
+          <p>Robotic Process Automation and AI-driven workflows that eliminate repetitive tasks and accelerate
+            operations.</p>
+          <div class="otags"><span class="tag">RPA</span><span class="tag">Workflow AI</span><span class="tag">Process
+              Mining</span></div>
+        </div>
+        <div class="oc rv">
+          <div class="oc-icon-box">📊</div>
+          <h3>Data Analytics & BI</h3>
+          <p>Real-time dashboards, predictive analytics, and data engineering pipelines that turn raw data into business
+            decisions.</p>
+          <div class="otags"><span class="tag">Power BI</span><span class="tag">Predictive</span><span class="tag">Data
+              Lakes</span></div>
+        </div>
+        <div class="oc rv">
+          <div class="oc-icon-box">☁</div>
+          <h3>Cloud & AI Infrastructure</h3>
+          <p>Scalable cloud architectures on AWS, Azure, and GCP — optimized for AI workloads, MLOps, and enterprise
+            performance.</p>
+          <div class="otags"><span class="tag">MLOps</span><span class="tag">AWS / Azure</span><span
+              class="tag">Kubernetes</span></div>
+        </div>
+        <div class="oc rv">
+          <div class="oc-icon-box">💬</div>
+          <h3>Conversational AI</h3>
+          <p>Intelligent chatbots, voice assistants, and AI agents built on large language models for customer service.
+          </p>
+          <div class="otags"><span class="tag">Chatbots</span><span class="tag">Voice AI</span><span class="tag">RAG
+              Systems</span></div>
+        </div>
+        <div class="oc rv">
+          <div class="oc-icon-box">📚</div>
+          <h3>AI Strategy & Consulting</h3>
+          <p>From AI readiness assessments to roadmap planning, we help enterprises build a robust AI adoption strategy.
+          </p>
+          <div class="otags"><span class="tag">AI Roadmap</span><span class="tag">Governance</span><span class="tag">PoC
+              → Scale</span></div>
+        </div>
+        <div class="oc oc-featured rv">
+          <div class="oc-feat-badge">⭐ Flagship</div>
+          <div class="oc-icon-box">🏪</div>
+          <div>
+            <h3>Outlet Productivity AI</h3>
+            <p>Purpose-built AI platform for Kirana stores, Pharmacies, QSRs and FMCG outlets — driving inventory
+              intelligence and demand forecasting.</p>
+            <div class="otags"><span class="tag">Kirana</span><span class="tag">Pharmacy</span><span
+                class="tag">QSR</span><span class="tag">FMCG</span><span class="tag">Demand AI</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sec-why section" id="why">
+    <div class="why-sec">
+      <div class="why-metrics rv">
+        <div class="wmetric">
+          <div class="wm-num">200+</div>
+          <div class="wm-lbl">Projects Delivered</div>
+        </div>
+        <div class="wmetric">
+          <div class="wm-num">98%</div>
+          <div class="wm-lbl">Client Satisfaction</div>
+        </div>
+        <div class="wmetric">
+          <div class="wm-num">40+</div>
+          <div class="wm-lbl">Enterprise Clients</div>
+        </div>
+        <div class="wmetric">
+          <div class="wm-num">10x</div>
+          <div class="wm-lbl">Faster Deployment</div>
+        </div>
+      </div>
+      <div class="rv"><span class="why-slbl">Why LIT</span>
+        <h2 class="why-sttl">Built Different. Delivered Smarter.</h2>
+        <ul class="wl">
+          <li>
+            <div class="wn">01</div>
+            <div>
+              <h4>Domain-first AI Design</h4>
+              <p>Every solution is architected around your industry's unique data, workflows, and compliance
+                requirements.</p>
+            </div>
+          </li>
+          <li>
+            <div class="wn">02</div>
+            <div>
+              <h4>End-to-End Ownership</h4>
+              <p>From ideation to production deployment, LIT owns the entire AI lifecycle as your technology partner.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="wn">03</div>
+            <div>
+              <h4>Measurable ROI Guarantee</h4>
+              <p>Our engagements are tied to business outcomes — efficiency gains, cost reduction, revenue uplift.</p>
+            </div>
+          </li>
+          <li>
+            <div class="wn">04</div>
+            <div>
+              <h4>Ethical, Explainable AI</h4>
+              <p>We build AI systems with transparency, fairness, and auditability baked in.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="sec-process section" id="process">
+    <div class="proc-inner">
+      <div class="proc-head rv"><span class="slbl">Our Approach</span>
+        <h2 class="sttl">From Vision to Value in 4 Steps</h2>
+      </div>
+      <div class="proc-steps">
+        <div class="proc-line"></div>
+        <div class="step rv">
+          <div class="step-dot">01</div>
+          <h4>Discover</h4>
+          <p>Deep-dive into your business challenges and data landscape to define the right AI use cases.</p>
+        </div>
+        <div class="step rv">
+          <div class="step-dot">02</div>
+          <h4>Design</h4>
+          <p>Co-create the solution architecture, model selection strategy, and integration blueprint.</p>
+        </div>
+        <div class="step rv">
+          <div class="step-dot">03</div>
+          <h4>Build & Validate</h4>
+          <p>Agile sprints with rapid prototyping, continuous testing, and stakeholder feedback loops.</p>
+        </div>
+        <div class="step rv">
+          <div class="step-dot">04</div>
+          <h4>Deploy & Scale</h4>
+          <p>Production-grade deployment with MLOps pipelines, monitoring, and model improvement.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sec-about section" id="about">
+    <div class="sec-inner">
+      <div class="about-grid">
+        <div class="rv">
+          <span class="slbl">About Us</span>
+          <h2 class="sttl">We Are Lohiya Intelligent Technologies</h2>
+          <p class="about-desc">Founded with a singular mission — to make AI work for every enterprise. LIT is an
+            AI-first technology company headquartered in India, delivering intelligent solutions that reshape how
+            businesses operate, decide, and grow.</p>
+          <p class="about-desc" style="margin-top:14px">From our flagship Outlet Productivity AI transforming India's
+            last-mile retail to enterprise ML platforms serving clients globally — we build AI that generates real,
+            measurable outcomes.</p>
+          <div class="about-vals"><span class="about-val">Innovation First</span><span class="about-val">Enterprise
+              Trust</span><span class="about-val">Ethical AI</span><span class="about-val">India-Built</span><span
+              class="about-val">Global Scale</span></div>
+        </div>
+        <div class="about-visual rv">
+          <div class="about-stat-item">
+            <div class="asi-ico">👥</div>
+            <div>
+              <div class="asi-num">120+</div>
+              <div class="asi-lbl">AI Engineers & Data Scientists</div>
+            </div>
+          </div>
+          <div class="about-stat-item">
+            <div class="asi-ico">📍</div>
+            <div>
+              <div class="asi-num">3</div>
+              <div class="asi-lbl">Offices across India</div>
+            </div>
+          </div>
+          <div class="about-stat-item">
+            <div class="asi-ico">🔒</div>
+            <div>
+              <div class="asi-num">ISO 27001</div>
+              <div class="asi-lbl">Certified & SOC 2 Compliant</div>
+            </div>
+          </div>
+          <div class="about-stat-item">
+            <div class="asi-ico">📅</div>
+            <div>
+              <div class="asi-num">2018</div>
+              <div class="asi-lbl">Founded — 6+ years of innovation</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-cta section" id="contact">
+    <div class="cta-inner">
+      <div class="cta-ban rv">
+        <div class="cta-txt">
+          <h2>Ready to Deliver Smarter with AI?</h2>
+          <p>Let's map your AI opportunity and build a solution that drives real business outcomes — fast.</p>
+        </div>
+        <div class="cta-acts">
+          <a href="mailto:hello@lohiyatech.com" class="btn-p">Start a Conversation</a>
+          <a href="#offerings" class="btn-o">View Solutions</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="fb">
+      <img class="theme-logo" src="../assets/lit-new-logo.png" alt="LOHIYA">
+      <!-- <span>LOHIYA GROUP</span> -->
+    </div>
+
+    <div class="footer-end">
+      <div class="fc">© 2025 Lohiya Intelligent Technologies Pvt. Ltd. All rights reserved.</div>
+      <ul class="fl">
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Use</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script>
+    /* ===== Scroll Reveal ===== */
+    const rvEls = document.querySelectorAll('.rv');
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e, i) => {
+        if (e.isIntersecting) {
+          setTimeout(() => e.target.classList.add('vis'), i * 65);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    rvEls.forEach(el => io.observe(el));
+
+    /* ===== Particles ===== */
+    (function () {
+      const c = document.getElementById('heroParticles');
+      if (!c) return;
+      for (let i = 0; i < 20; i++) {
+        const p = document.createElement('div');
+        p.className = 'particle';
+        const sz = Math.random() * 4 + 2;
+        p.style.cssText = `
+        width: ${sz}px;
+        height: ${sz}px;
+        left: ${Math.random() * 100}%;
+        animation-duration: ${Math.random() * 14 + 8}s;
+        animation-delay: ${Math.random() * 12}s;
+        background: ${Math.random() > 0.5 ? 'var(--g)' : 'var(--b)'};
+      `;
+        c.appendChild(p);
+      }
+    })();
+
+    /* ===== Nav Shadow on Scroll ===== */
+    window.addEventListener('scroll', () => {
+      const nav = document.querySelector('nav');
+      if (nav) {
+        nav.style.boxShadow = window.scrollY > 10 ? '0 8px 32px rgba(0,0,0,.35)' : 'none';
+      }
+    }, { passive: true });
+
+    /* ===== Theme Toggle & Dynamic Logos ===== */
+    const html = document.documentElement;
+    const themeToggle = document.getElementById('themeToggle');
+    const savedTheme = localStorage.getItem('theme') || 'dark';
+
+    // Set initial theme
+    html.setAttribute('data-theme', savedTheme);
+    themeToggle.textContent = savedTheme === 'dark' ? '🌙' : '☀️';
+
+    // Function to update all logos dynamically
+    function updateLogos(theme) {
+      const themeLogos = document.querySelectorAll('.theme-logo');
+      themeLogos.forEach(logo => {
+        logo.src = theme === 'dark' ? '../assets/lit-new-logo-dark.png' : '../assets/lit-new-logo.png';
+      });
+    }
+
+    // Initial logo update
+    updateLogos(savedTheme);
+
+    // Toggle theme on click
+    themeToggle.addEventListener('click', () => {
+      const currentTheme = html.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', newTheme);
+      localStorage.setItem('theme', newTheme);
+      themeToggle.textContent = newTheme === 'dark' ? '🌙' : '☀️';
+      updateLogos(newTheme); // Update logos dynamically
+    });
+  </script>
+</body>
+
+</html>
